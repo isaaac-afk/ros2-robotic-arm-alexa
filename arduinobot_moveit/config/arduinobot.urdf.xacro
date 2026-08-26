@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot xmlns:xacro="http://ros.org/wiki/xacro" name="arduinobot">
+    <xacro:arg name="initial_positions_file" default="initial_positions.yaml" />
+
+    <!-- Set use_sim=false so Section 5's URDF skips its Gazebo/ros2_control
+         includes. Our local mock_components ros2_control is used instead. -->
+    <xacro:arg name="use_sim" default="false"/>
+    <xacro:include filename="$(find arduinobot_description)/urdf/arduinobot.urdf.xacro" />
+
+    <!-- Local moveit ros2_control macro with mock_components/GenericSystem -->
+    <xacro:include filename="arduinobot_moveit.ros2_control.xacro" />
+    <xacro:arduinobot_moveit_ros2_control name="FakeSystem" initial_positions_file="$(arg initial_positions_file)"/>
+</robot>
