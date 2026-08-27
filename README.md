@@ -2,7 +2,8 @@
 
 A complete 4-DOF robotic arm controlled by voice commands through Amazon Alexa, built with ROS 2 Jazzy, MoveIt 2, ros2_control, and an Arduino Mega.
 
-![Robot Setup](media/robot_full_setup.jpg)
+![Robot Setup](media/Robot_Full_Setup.jpg)
+![RViz Simulation](media/rviz_demo.gif)
 ![Robot Side View](media/robot_side_view.jpg)
 
 ## What This Project Does
