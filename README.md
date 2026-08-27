@@ -2,16 +2,16 @@
 
 A complete 4-DOF robotic arm controlled by voice commands through Amazon Alexa, built with ROS 2 Jazzy, MoveIt 2, ros2_control, and an Arduino Mega.
 
-![Robot Setup](media/Robot_Full_Setup.jpg)
+![Robot Setup](media/robot_full_setup.jpg)
 
-
+![Robot Side View](media/robot_side_view.jpg)
 
 ## What This Project Does
 
 Say "Alexa, open activate robot" followed by "pick the pen" — and a physical robotic arm moves to a pick position. The voice command travels from Alexa's cloud through an ngrok tunnel to a Flask server, which sends a ROS 2 action goal to a task server. MoveIt 2 plans the trajectory, ros2_control executes it through a custom hardware interface that communicates over serial with an Arduino Mega, which drives four SG90 servo motors.
 
 The entire pipeline — from voice to physical movement — runs on a single machine using WSL 2 (Ubuntu 24.04) with USB passthrough to the Arduino.
-![Robot Side View](media/robot_side_view.jpg)
+
 
 ## System Architecture
 
