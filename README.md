@@ -14,7 +14,6 @@ The entire pipeline — from voice to physical movement — runs on a single mac
 
 
 ## System Architecture
-
 ```
 Voice Command (Alexa Simulator)
         │
